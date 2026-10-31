@@ -1,28 +1,20 @@
-# Hi, I'm Hasini! 👋
+# Hi, I'm Hasini 👋
 
-🎓 Third-year BSc Computer Science student
+Third-year BSc Computer Science student at Andhra University (Visakhapatnam, India), aiming for a software engineering internship. I build Python projects in data analysis and AI.
 
-💻 Learning Python, programming fundamentals,
-and software development.
+## 🛠️ Skills
+- **Languages:** Python, Java, C, PHP
+- **Web:** HTML, CSS
+- **Data:** Pandas, NumPy, Matplotlib, Streamlit, Excel, DBMS
+- **Tools:** Git, GitHub
 
-🌱 Currently working on:
-- Improving my Python skills
-- Learning Git and GitHub
-- Building beginner-friendly projects
-- Developing problem-solving skills
+## 🚀 Projects
+- **[ResumeAI](https://github.com/hasinibavirisetty15-cpu/ResumeAI)**: resume analyzer and ATS optimizer built with Python and Streamlit, with unit tests
+- **Sales & Management Data Analysis**: data cleaning and product-wise sales analysis with Pandas, NumPy, Matplotlib
+- **Animal Sound Analysis**: classifying animal sound data with Python and AI techniques
 
-🛠️ Technologies I'm learning:
-- Python
-- C
-- Java
-- HTML and CSS
-- SQL and databases
+## 📚 Currently Learning
+scikit-learn, model evaluation, and software engineering best practices
 
-🎯 My goal:
-To become a skilled software developer by
-building practical projects and learning
-through hands-on experience.
-
-📍 Visakhapatnam, India
-
-✨ One step at a time, one project at a time!
+## 📫 Contact
+[hasinibavirisetty9@gmail.com](mailto:hasinibavirisetty9@gmail.com)
